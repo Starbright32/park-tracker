@@ -1,26 +1,34 @@
 [
-  {
-    "name": "Freedom Park",
-    "latitude": 35.19177193085518,
-    "longitude": -80.8432227323733,
-    "views": "Pond",
-    "activites": "Playground, Volleyball, Baseball, Soccer, Ice cream truck",
-    "visited": true
-  },
-  {
-    "name": "Colonel Francis J. Beatty Park",
-    "latitude": 35.06457397705996,
-    "longitude": -80.73849840881839,
-    "views": "Lake",
-    "activites": "Pickleball",
-    "visited": true
-  },
-  {
-    "name": "Elon Homes Park",
-    "latitude": 35.020241427566006,
-    "longitude": -80.84126423912643,
-    "views": "Woods, Pond",
-    "activites": "Soccer, Disc Golf, Field",
-    "visited": true
-  }
+    {
+        "name": "Freedom Park",
+        "latitude": 35.19177193085518,
+        "longitude": -80.8432227323733,
+        "views": "Pond",
+        "activites": "Playground, Volleyball, Baseball, Soccer, Ice cream truck",
+        "visited": "Yes"
+    },
+    {
+        "name": "Colonel Francis J. Beatty Park",
+        "latitude": 35.06457397705996,
+        "longitude": -80.73849840881839,
+        "views": "Lake",
+        "activites": "Pickleball",
+        "visited": "Yes"
+    },
+    {
+        "name": "Elon Homes Park",
+        "latitude": 35.020241427566006,
+        "longitude": -80.84126423912643,
+        "views": "Woods, Pond",
+        "activites": "Soccer, Disc Golf, Field",
+        "visited": "Yes"
+    },
+    {
+        "name": "Hornet's Nest Park",
+        "latitude": 35.32111739725467,
+        "longitude": -80.87368466234177,
+        "views": "Ponds, Woods",
+        "activities": "Disk Golf",
+        "visited": "Yes"
+    }
 ]
