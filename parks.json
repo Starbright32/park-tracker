@@ -30,5 +30,13 @@
         "views": "Ponds, Woods",
         "activities": "Disk Golf",
         "visited": "Yes"
+    },
+    {
+        "name": "Marvin Efird Park",
+        "latitude": 34.99008118223932,
+        "longitude": -80.79019511817512,
+        "views": "Woods, Pond",
+        "activities": "Swinging Benches, Disk Golf, Fire Pit",
+        "visited": "Yes"
     }
 ]
